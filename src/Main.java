@@ -1,8 +1,5 @@
 import org.jfree.ui.RefineryUtilities;
 
-/**
- * @author Zack
- */
 public class Main {
     public static void main(String[] args) {
         // Define the initial coefficient matrix and constants
